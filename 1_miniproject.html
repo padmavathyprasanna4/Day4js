@@ -1,0 +1,23 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+ </head>
+ <h2>Multiplication Table Generator</h2>
+ <body>
+   <script>
+    // Step 1: Prompt the user for a number
+    let num = parseInt(prompt("Enter a number to display its multiplication table:"));
+
+    // Step 2: Use a for loop to iterate from 1 to 10
+    for (let i = 1; i <= 10; i++) {
+      // Step 3: Multiply the number with the loop counter
+      let result = num * i;
+
+      // Step 4: Display the formatted output
+      console.log(`${num} x ${i} = ${result}`);
+    }
+      </script>
+ </body>
